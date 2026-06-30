@@ -181,7 +181,7 @@ curl -X POST http://localhost:8081/api/data/execute \
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# ISERT
+# INSERT
 
 curl -X POST http://localhost:8081/api/data/execute \
 -H "Content-Type: application/json" \
